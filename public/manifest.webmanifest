@@ -1,0 +1,25 @@
+{
+  "name": "KAGUVI DIST",
+  "short_name": "KAGUVI",
+  "description": "Discover suppliers, source automotive parts and connect with the market.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#F7F4EC",
+  "theme_color": "#D4AF37",
+  "icons": [
+    {
+      "src": "/kaguvi-dist-icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/kaguvi-dist-icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
